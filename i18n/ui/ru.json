@@ -1197,6 +1197,10 @@
 "Radius": "Радиус",
 "Very Large": "Очень большой",
 "Variable": "Переменный",
-"# Historic": "# Исторический"
+"# Historic": "# Исторический",
+"Can Allocate Passive Skills from the Huntress's starting point": "Можно выбрать пассивные умения из начальной точки Копейщицы",
+"Can Allocate Passive Skills from the Monk's starting point": "Можно выбрать пассивные умения из начальной точки Монаха",
+"Can Allocate Passive Skills from the Witch's starting point": "Можно выбрать пассивные умения из начальной точки Ведьмы",
+"Can Allocate Passive Skills from the Druid's starting point": "Можно выбрать пассивные умения из начальной точки Друида"
 }
 }

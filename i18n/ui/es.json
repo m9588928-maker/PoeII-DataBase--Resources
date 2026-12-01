@@ -1178,6 +1178,10 @@
 "Radius": "Radio",
 "Very Large": "Muy grande",
 "Variable": "Variable",
-"# Historic": "# Histórica"
+"# Historic": "# Histórica",
+"Can Allocate Passive Skills from the Huntress's starting point": "Puedes asignar habilidades pasivas desde el punto de origen de la Cazadora",
+"Can Allocate Passive Skills from the Monk's starting point": "Puedes asignar habilidades pasivas desde el punto de origen del Monje",
+"Can Allocate Passive Skills from the Witch's starting point": "Puedes asignar habilidades pasivas desde el punto de origen de la Bruja",
+"Can Allocate Passive Skills from the Druid's starting point": "Puedes asignar habilidades pasivas desde el punto de origen del Druida"
 }
 }

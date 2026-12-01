@@ -1196,6 +1196,10 @@
 "Radius": "範囲",
 "Very Large": "特大",
 "Variable": "可変",
-"# Historic": "# ヒストリック"
+"# Historic": "# ヒストリック",
+"Can Allocate Passive Skills from the Huntress's starting point": "ハントレスの開始地点からパッシブスキルを割り当てられるようになる",
+"Can Allocate Passive Skills from the Monk's starting point": "モンクの開始地点からパッシブスキルを割り当てられるようになる",
+"Can Allocate Passive Skills from the Witch's starting point": "ウィッチの開始地点からパッシブスキルを割り当てられるようになる",
+"Can Allocate Passive Skills from the Druid's starting point": "ドルイドの開始地点からパッシブスキルを割り当てられるようになる"
 }
 }

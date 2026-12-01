@@ -1194,6 +1194,10 @@
 "Variable": "แปรผัน",
 "# Historic": "# ประวัติศาสตร์",
 "Limited to": "จำนวนจำกัด",
-"Historic": "ประวัติศาสตร์"
+"Historic": "ประวัติศาสตร์",
+"Can Allocate Passive Skills from the Huntress's starting point": "สามารถอัพพาสซีฟจากจุดเริ่มต้นของ Huntress",
+"Can Allocate Passive Skills from the Monk's starting point": "สามารถอัพพาสซีฟจากจุดเริ่มต้นของ Monk",
+"Can Allocate Passive Skills from the Witch's starting point": "สามารถอัพพาสซีฟจากจุดเริ่มต้นของ Witch",
+"Can Allocate Passive Skills from the Druid's starting point": "สามารถอัพพาสซีฟจากจุดเริ่มต้นของ Druid"
 }
 }

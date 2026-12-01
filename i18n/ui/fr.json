@@ -1149,6 +1149,10 @@
 "Radius": "Rayon",
 "Very Large": "Très grand",
 "Variable": "Variable",
-"# Historic": "# Historique"
+"# Historic": "# Historique",
+"Can Allocate Passive Skills from the Huntress's starting point": "Vous pouvez attribuer des Points de Talent depuis le point de départ de la Chasseresse",
+"Can Allocate Passive Skills from the Monk's starting point": "Vous pouvez attribuer des Points de Talent depuis le point de départ du Moine",
+"Can Allocate Passive Skills from the Witch's starting point": "Vous pouvez attribuer des Points de Talent depuis le point de départ de la Sorcière",
+"Can Allocate Passive Skills from the Druid's starting point": "Vous pouvez attribuer des Points de Talent depuis le point de départ du Druide"
 }
 }
