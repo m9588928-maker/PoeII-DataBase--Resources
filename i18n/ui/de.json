@@ -1176,6 +1176,11 @@
 "Lineage Gems": "Abstammungsgemmen",
 "Normal Items": "Normale Gegenstände",
 "Possession Effects": "Besessenheitseffekte",
-"Spirit Types": "Geisterarten"
+"Spirit Types": "Geisterarten",
+"Weapon Set III": "Waffenset III",
+"Deallocate this passive": "Diese Passive freigeben",
+"Click the passive to change your choice": "Passive anklicken, um die Wahl zu ändern",
+"Allocate, then click the passive to choose one": "Zuweisen, dann die Passive anklicken und eine auswählen",
+"Allocated · Click to change choice": "Zugewiesen · Klicken, um die Wahl zu ändern"
 }
 }

@@ -1221,6 +1221,11 @@
 "Lineage Gems": "เจมสายเลือด",
 "Normal Items": "ไอเทมธรรมดา",
 "Possession Effects": "เอฟเฟกต์การสิง",
-"Spirit Types": "ประเภทวิญญาณ"
+"Spirit Types": "ประเภทวิญญาณ",
+"Weapon Set III": "ชุดอาวุธ III",
+"Deallocate this passive": "ยกเลิกการลงพาสซีฟนี้",
+"Click the passive to change your choice": "คลิกพาสซีฟเพื่อเปลี่ยนตัวเลือก",
+"Allocate, then click the passive to choose one": "ลงพาสซีฟก่อน แล้วคลิกเพื่อเลือกหนึ่งอย่าง",
+"Allocated · Click to change choice": "ลงแล้ว · คลิกเพื่อเปลี่ยนตัวเลือก"
 }
 }

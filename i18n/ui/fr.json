@@ -1176,6 +1176,11 @@
 "Lineage Gems": "Gemmes de lignée",
 "Normal Items": "Objets normaux",
 "Possession Effects": "Effets de possession",
-"Spirit Types": "Types d'esprit"
+"Spirit Types": "Types d'esprit",
+"Weapon Set III": "Set d'armes III",
+"Deallocate this passive": "Désallouer ce passif",
+"Click the passive to change your choice": "Cliquez sur le passif pour changer votre choix",
+"Allocate, then click the passive to choose one": "Allouez, puis cliquez sur le passif pour en choisir un",
+"Allocated · Click to change choice": "Alloué · Cliquez pour changer de choix"
 }
 }

@@ -1223,6 +1223,11 @@
 "Lineage Gems": "혈통 젬",
 "Normal Items": "일반 아이템",
 "Possession Effects": "빙의 효과",
-"Spirit Types": "영혼 종류"
+"Spirit Types": "영혼 종류",
+"Weapon Set III": "무기 세트 III",
+"Deallocate this passive": "이 패시브 할당 해제",
+"Click the passive to change your choice": "패시브를 클릭해 선택 변경",
+"Allocate, then click the passive to choose one": "할당한 뒤 패시브를 클릭해 하나 선택",
+"Allocated · Click to change choice": "할당됨 · 클릭해 선택 변경"
 }
 }

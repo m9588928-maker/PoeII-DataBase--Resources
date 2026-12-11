@@ -890,7 +890,7 @@
 "Allocated · click to refund": "Asignado · haz clic para reembolsar",
 "Another class start": "Inicio de otra clase",
 "Class start": "Inicio de la clase",
-"Choose one": "Elige uno",
+"Choose one": "Elige una",
 "then choose one": "luego elige uno",
 "Click to allocate (no Ascendancy point needed)": "Haz clic para asignar (no requiere puntos de Ascendencia)",
 "Click to switch to this option (only one per group)": "Haz clic para cambiar a esta opción (solo una por grupo)",
@@ -1205,6 +1205,11 @@
 "Lineage Gems": "Gemas de linaje",
 "Normal Items": "Objetos normales",
 "Possession Effects": "Efectos de posesión",
-"Spirit Types": "Tipos de espíritu"
+"Spirit Types": "Tipos de espíritu",
+"Weapon Set III": "Conjunto de armas III",
+"Deallocate this passive": "Desasignar esta pasiva",
+"Click the passive to change your choice": "Haz clic en la pasiva para cambiar tu elección",
+"Allocate, then click the passive to choose one": "Asígnala y haz clic en la pasiva para elegir una",
+"Allocated · Click to change choice": "Asignada · Haz clic para cambiar la elección"
 }
 }

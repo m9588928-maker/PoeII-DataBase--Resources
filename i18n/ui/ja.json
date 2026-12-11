@@ -1223,6 +1223,11 @@
 "Lineage Gems": "血統ジェム",
 "Normal Items": "ノーマルアイテム",
 "Possession Effects": "憑依効果",
-"Spirit Types": "精霊の種類"
+"Spirit Types": "精霊の種類",
+"Weapon Set III": "武器セット III",
+"Deallocate this passive": "このパッシブの割り当てを解除",
+"Click the passive to change your choice": "パッシブをクリックして選択を変更",
+"Allocate, then click the passive to choose one": "割り当て後、パッシブをクリックして1つ選択",
+"Allocated · Click to change choice": "割り当て済み · クリックで選択を変更"
 }
 }

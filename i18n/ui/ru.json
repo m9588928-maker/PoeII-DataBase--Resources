@@ -1224,6 +1224,11 @@
 "Lineage Gems": "Камни родословной",
 "Normal Items": "Обычные предметы",
 "Possession Effects": "Эффекты одержимости",
-"Spirit Types": "Типы духов"
+"Spirit Types": "Типы духов",
+"Weapon Set III": "Комплект оружия III",
+"Deallocate this passive": "Отменить это умение",
+"Click the passive to change your choice": "Нажмите на умение, чтобы изменить выбор",
+"Allocate, then click the passive to choose one": "Изучите умение, затем нажмите на него, чтобы выбрать",
+"Allocated · Click to change choice": "Изучено · Нажмите, чтобы изменить выбор"
 }
 }
